@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maximilian Steiger | Fullstack Developer</title>
+    <meta name="description"
+        content="Portfolio von Maximilian Steiger, Fullstack Developer und Softwareentwickler. Entdecke meine Projekte und Ausbildung.">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="container"
+            style="display: flex; justify-content: space-between; align-items: center; height: 80px;">
+            <div style="font-size: 1.2rem; font-weight: 700; color: var(--clr-primary);">MS.</div>
+            <ul style="display: flex; gap: 2rem;">
+                <li><a href="#about">Über mich</a></li>
+                <li><a href="#education">Ausbildung</a></li>
+                <li><a href="#projects">Projekte</a></li>
+                <li><a href="#contact">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="about" class="container reveal hero-section"
+            style="padding: 0; min-height: 95vh; display: flex; align-items: center; position: relative; overflow: visible;">
+            <div style="display: flex; align-items: center; gap: 0; width: 100%; position: relative; z-index: 10;">
+                <div style="flex: 1; position: relative; z-index: 20;">
+                    <h1 style="font-size: 4.6rem; margin-bottom: 1rem; line-height: 1.1;">Hallo, ich bin <span
+                            style="color: var(--clr-primary);">Maximilian</span>.</h1>
+                    <h2 style="font-size: 2.5rem; color: var(--clr-text-muted); margin-bottom: 2rem;">
+                        Fullstack-Developer / Softwareentwickler</h2>
+                    <p
+                        style="font-size: 1.4rem; margin-bottom: 2.5rem; max-width: 600px; color: var(--clr-text-muted);">
+                        Seit 8 Jahren ist die IT meine Welt. Nach meiner Ausbildung an der HTL für IT-Medientechnik
+                        vertiefe ich nun mein Wissen im Studium der Wirtschaftsinformatik an der JKU. Dabei konnte ich
+                        bereits erste Erfahrungen in der Softwareentwicklung sammeln und einige Projekte umsetzen.
+
+                    </p>
+                </div>
+                <div style="flex: 1.5; display: flex; justify-content: flex-end; position: relative;">
+                    <div class="hero-image-container"
+                        style="width: 100%; max-width: 900px; position: relative; right: -150px; pointer-events: none;">
+                        <img src="assets/images/background_website.png" alt="Maximilian Steiger"
+                            style="width: 150%; height: auto; object-fit: contain; filter: drop-shadow(0 20px 50px rgba(0,0,0,0.15));">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Scroll Indicator -->
+            <a href="#education"
+                style="position: absolute; bottom: 2rem; left: 50%; transform: translateX(-50%); color: var(--clr-primary); font-size: 2rem; animation: bounce 2s infinite; cursor: pointer;">
+                <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M7 13l5 5 5-5M7 6l5 5 5-5" />
+                </svg>
+            </a>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" style="background-color: var(--clr-surface);">
+            <div class="container reveal">
+                <h2 style="text-align: center; margin-bottom: 3rem; font-size: 2.5rem;">Schullaufzeit</h2>
+                <div
+                    style="max-width: 800px; margin: 0 auto; position: relative; border-left: 3px solid var(--clr-primary); padding-left: 2rem;">
+                    <div style="margin-bottom: 3rem;">
+                        <h3 style="color: var(--clr-primary);">Johannes Kepler Universität Linz</h3>
+                        <p style="font-weight: 600;">Bachelorstudium Wirtschaftsinformatik</p>
+                        <p style="color: var(--clr-text-muted);">Okt. 2024 - vorauss. Juni 2027</p>
+                        <p>Softwareentwicklung, IT-Management, Datenbanksysteme, Geschäftsprozessmanagement</p>
+                    </div>
+                    <div>
+                        <h3 style="color: var(--clr-primary);">HTL Leonding</h3>
+                        <p style="font-weight: 600;">Abteilung für IT-Medientechnik</p>
+                        <p style="color: var(--clr-text-muted);">2018 - 2023</p>
+                        <p>Programmierung, Webentwicklung, Grafikdesign, Netzwerktechnik</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section (Stärken) -->
+        <section id="skills">
+            <div class="container reveal">
+                <h2 style="text-align: center; margin-bottom: 3rem; font-size: 2.5rem;">Meine Stärken</h2>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem;">
+                    <div style="padding: 2.5rem; background: var(--clr-surface); border-radius: 20px; border: 1px solid var(--clr-border); box-shadow: var(--shadow-sm); transition: transform 0.3s ease;"
+                        onmouseover="this.style.transform='translateY(-10px)'"
+                        onmouseout="this.style.transform='translateY(0)'">
+                        <div style="color: var(--clr-primary); font-size: 2rem; margin-bottom: 1rem;">💻</div>
+                        <h3 style="margin-bottom: 1rem;">Frontend</h3>
+                        <p style="color: var(--clr-text-muted);">HTML, CSS, JavaScript, TypeScript, Angular</p>
+                    </div>
+                    <div style="padding: 2.5rem; background: var(--clr-surface); border-radius: 20px; border: 1px solid var(--clr-border); box-shadow: var(--shadow-sm); transition: transform 0.3s ease;"
+                        onmouseover="this.style.transform='translateY(-10px)'"
+                        onmouseout="this.style.transform='translateY(0)'">
+                        <div style="color: var(--clr-primary); font-size: 2rem; margin-bottom: 1rem;">⚙️</div>
+                        <h3 style="margin-bottom: 1rem;">Backend</h3>
+                        <p style="color: var(--clr-text-muted);">Java, Node.js, Express, Python, SQL</p>
+                    </div>
+                    <div style="padding: 2.5rem; background: var(--clr-surface); border-radius: 20px; border: 1px solid var(--clr-border); box-shadow: var(--shadow-sm); transition: transform 0.3s ease;"
+                        onmouseover="this.style.transform='translateY(-10px)'"
+                        onmouseout="this.style.transform='translateY(0)'">
+                        <div style="color: var(--clr-primary); font-size: 2rem; margin-bottom: 1rem;">🛠️</div>
+                        <h3 style="margin-bottom: 1rem;">Tools & More</h3>
+                        <p style="color: var(--clr-text-muted);">Git, Docker, Linux, VS Code, Agile (Scrum), Canva, Jira
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" style="background-color: var(--clr-surface);">
+            <div class="container">
+                <h2 style="text-align: center; margin-bottom: 4rem; font-size: 2.5rem;">Projekte</h2>
+
+                <div style="display: flex; flex-direction: column; gap: 4rem;">
+                    <!-- 2026 -->
+                    <!-- Project: Arte Manager -->
+                    <div class="reveal" style="display: flex; gap: 2.5rem; align-items: center;">
+                        <div style="flex: 1; border-radius: 20px; overflow: hidden; box-shadow: var(--shadow-md);">
+                            <img src="assets/images/arteMan.png" alt="Arte Manager" style="width: 100%;">
+                        </div>
+                        <div style="flex: 1;">
+                            <div style="color: var(--clr-primary); font-weight: 600; margin-bottom: 0.5rem;">2026</div>
+                            <h3 style="font-size: 2.2rem; margin-bottom: 1rem;">Arte Manager</h3>
+                            <p style="font-size: 1.1rem; margin-bottom: 1.5rem; color: var(--clr-text-muted);">
+                                Eine Desktop-Anwendung zur effizienten Verwaltung von Dokumentationen und Serien der
+                                Plattform ARTE. Die App bietet integrierte Statistiken, Notizen, personalisierte
+                                Watchlists
+                                sowie eine übersichtliche Organisation nach Sendereihen. Die Anwendung entstand aus dem
+                                Bedürfnis, ARTE-Dokumentationen strukturierter zu verwalten, da die hauseigene Mediathek
+                                oft unübersichtlich wirkte.
+                            </p>
+                            <div style="display: flex; gap: 0.8rem; flex-wrap: wrap; margin-bottom: 2rem;">
+                                <span
+                                    style="background: var(--clr-primary); color: white; padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">Angular</span>
+                                <span
+                                    style="background: var(--clr-bg); color: var(--clr-primary); border: 1px solid var(--clr-primary); padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">Neutralino.js</span>
+                                <span
+                                    style="background: var(--clr-bg); color: var(--clr-primary); border: 1px solid var(--clr-primary); padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">Node.js</span>
+                                <span
+                                    style="background: var(--clr-bg); color: var(--clr-primary); border: 1px solid var(--clr-primary); padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">TypeScript</span>
+                                <span
+                                    style="background: var(--clr-bg); color: var(--clr-primary); border: 1px solid var(--clr-primary); padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">AI</span>
+                                <span
+                                    style="background: var(--clr-bg); color: var(--clr-primary); border: 1px solid var(--clr-primary); padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">SQLite</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 2025 -->
+                    <!-- Project: BookLib -->
+                    <div class="reveal" style="display: flex; gap: 2.5rem; align-items: center;">
+                        <div style="flex: 1; border-radius: 20px; overflow: hidden; box-shadow: var(--shadow-md);">
+                            <img src="assets/images/bookLib.png" alt="BookLib" style="width: 100%;">
+                        </div>
+                        <div style="flex: 1;">
+                            <div style="color: var(--clr-primary); font-weight: 600; margin-bottom: 0.5rem;">2025</div>
+                            <h3 style="font-size: 2.2rem; margin-bottom: 1rem;">BookLib</h3>
+                            <p style="font-size: 1.1rem; margin-bottom: 1.5rem; color: var(--clr-text-muted);">
+                                Eine spezialisierte Lösung zur Verwaltung von PDF-Dokumenten und Studienbüchern.
+                                Entwickelt, um das Chaos im Download-Ordner zu bändigen, bietet BookLib einen
+                                integrierten PDF-Viewer, eine strukturierte Verwaltung der Dateien in Ordnern und dient
+                                als zentrales Wissenszentrum für das Studium. Dabei
+                                konnte ich erste Erfahrungen mit Electron, Vue.js und KI-gestützter Entwicklung sammeln.
+                            </p>
+                            <div style="display: flex; gap: 0.8rem; flex-wrap: wrap; margin-bottom: 2rem;">
+                                <span
+                                    style="background: var(--clr-primary); color: white; padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">Vue</span>
+                                <span
+                                    style="background: var(--clr-bg); color: var(--clr-primary); border: 1px solid var(--clr-primary); padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">Electron</span>
+                                <span
+                                    style="background: var(--clr-bg); color: var(--clr-primary); border: 1px solid var(--clr-primary); padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">SQLite</span>
+                                <span
+                                    style="background: var(--clr-bg); color: var(--clr-primary); border: 1px solid var(--clr-primary); padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">Quasar</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 2023 -->
+                    <!-- Project: Leo Tools -->
+                    <div class="reveal" style="display: flex; gap: 2.5rem; align-items: center;">
+                        <div style="flex: 1; border-radius: 20px; overflow: hidden; box-shadow: var(--shadow-md);">
+                            <img src="assets/images/leorent.png" alt="Leo Tools" style="width: 100%;">
+                        </div>
+                        <div style="flex: 1;">
+                            <div style="color: var(--clr-primary); font-weight: 600; margin-bottom: 0.5rem;">2023</div>
+                            <h3 style="font-size: 2.2rem; margin-bottom: 1rem;">Leo Tools</h3>
+                            <p style="font-size: 1.1rem; margin-bottom: 1.5rem; color: var(--clr-text-muted);">
+                                Eine Webapplikation zur digitalen Verwaltung und zum Verleih von
+                                Medientechnik-Equipment. Das Projekt entstand im Rahmen des Fachs Projektentwicklung und
+                                wurde in einem kleinen Scrum-Team realisiert. Meine Schwerpunkte lagen in der
+                                Backend-Entwicklung mit NestJS, der Integration der LDAP-Schnittstelle sowie dem
+                                Datenmanagement mit Prisma.
+                            </p>
+                            <div style="display: flex; gap: 0.8rem; flex-wrap: wrap; margin-bottom: 2rem;">
+                                <span
+                                    style="background: var(--clr-primary); color: white; padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">NestJS</span>
+                                <span
+                                    style="background: var(--clr-bg); color: var(--clr-primary); border: 1px solid var(--clr-primary); padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">Prisma</span>
+                                <span
+                                    style="background: var(--clr-bg); color: var(--clr-primary); border: 1px solid var(--clr-primary); padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">LDAP</span>
+                                <span
+                                    style="background: var(--clr-bg); color: var(--clr-primary); border: 1px solid var(--clr-primary); padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">Angular</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project: YouTube Trend Analyser -->
+                    <div class="reveal" style="display: flex; gap: 2.5rem; align-items: center;">
+                        <div style="flex: 1; border-radius: 20px; overflow: hidden; box-shadow: var(--shadow-md);">
+                            <img src="assets/images/youtubeAnalyzer.png" alt="YouTube Trend Analyser"
+                                style="width: 100%;">
+                        </div>
+                        <div style="flex: 1;">
+                            <div style="color: var(--clr-primary); font-weight: 600; margin-bottom: 0.5rem;">2023</div>
+                            <h3 style="font-size: 2.2rem; margin-bottom: 1rem;">YouTube Trend Analyser</h3>
+                            <p style="font-size: 1.1rem; margin-bottom: 1.5rem; color: var(--clr-text-muted);">
+                                Ein Analysetool für tägliche YouTube-Trends über die Google API. Es ermöglicht tiefe
+                                Einblicke in Metadaten, wie die Verwendung von Emojis in Titeln oder die Performance
+                                führender Creator über bestimmte Zeiträume.
+                            </p>
+                            <div style="display: flex; gap: 0.8rem; flex-wrap: wrap; margin-bottom: 2rem;">
+                                <span
+                                    style="background: var(--clr-primary); color: white; padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">Node.js</span>
+                                <span
+                                    style="background: var(--clr-bg); color: var(--clr-primary); border: 1px solid var(--clr-primary); padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">JavaScript</span>
+                                <span
+                                    style="background: var(--clr-bg); color: var(--clr-primary); border: 1px solid var(--clr-primary); padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">YouTube
+                                    API</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 2022 -->
+                    <!-- Project: AoC Tool -->
+                    <div class="reveal" style="display: flex; gap: 2.5rem; align-items: center;">
+                        <div style="flex: 1; border-radius: 20px; overflow: hidden; box-shadow: var(--shadow-md);">
+                            <img src="assets/images/aoc.png" alt="AoC Tool" style="width: 100%;">
+                        </div>
+                        <div style="flex: 1;">
+                            <div style="color: var(--clr-primary); font-weight: 600; margin-bottom: 0.5rem;">2022</div>
+                            <h3 style="font-size: 2.2rem; margin-bottom: 1rem;">AoC Tool</h3>
+                            <p style="font-size: 1.1rem; margin-bottom: 1.5rem; color: var(--clr-text-muted);">
+                                Ein Automatisierungstool für den "Advent of Code", das auf Knopfdruck die notwendige
+                                Ordnerstruktur und Standarddateien erstellt. Es ermöglicht einen sofortigen Start in die
+                                täglichen Programmier-Challenges via CMD.
+                            </p>
+                            <div style="display: flex; gap: 0.8rem; flex-wrap: wrap; margin-bottom: 2rem;">
+                                <span
+                                    style="background: var(--clr-primary); color: white; padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">Batch</span>
+                                <span
+                                    style="background: var(--clr-bg); color: var(--clr-primary); border: 1px solid var(--clr-primary); padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">Windows</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project: Constants Memorizer -->
+                    <div class="reveal" style="display: flex; gap: 2.5rem; align-items: center;">
+                        <div style="flex: 1; border-radius: 20px; overflow: hidden; box-shadow: var(--shadow-md);">
+                            <img src="assets/images/konstantenMem.png" alt="Constants Memorizer" style="width: 100%;">
+                        </div>
+                        <div style="flex: 1;">
+                            <div style="color: var(--clr-primary); font-weight: 600; margin-bottom: 0.5rem;">2022</div>
+                            <h3 style="font-size: 2.2rem; margin-bottom: 1rem;">Constants Memorizer</h3>
+                            <p style="font-size: 1.1rem; margin-bottom: 1.5rem; color: var(--clr-text-muted);">
+                                Eine interaktive Plattform zum Einprägen mathematischer Konstanten wie Pi oder der
+                                Eulerschen Zahl. Entwickelt, um Wissen durch gezielte Abfragen spielerisch zu festigen
+                                und den Lernerfolg zu steigern.
+                            </p>
+                            <div style="display: flex; gap: 0.8rem; flex-wrap: wrap; margin-bottom: 2rem;">
+                                <span
+                                    style="background: var(--clr-primary); color: white; padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">HTML</span>
+                                <span
+                                    style="background: var(--clr-bg); color: var(--clr-primary); border: 1px solid var(--clr-primary); padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">CSS</span>
+                                <span
+                                    style="background: var(--clr-bg); color: var(--clr-primary); border: 1px solid var(--clr-primary); padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project: VocabTrainer -->
+                    <div class="reveal" style="display: flex; gap: 2.5rem; align-items: center;">
+                        <div style="flex: 1; border-radius: 20px; overflow: hidden; box-shadow: var(--shadow-md);">
+                            <img src="assets/images/englishVocabTrainer.png" alt="VocabTrainer" style="width: 100%;">
+                        </div>
+                        <div style="flex: 1;">
+                            <div style="color: var(--clr-primary); font-weight: 600; margin-bottom: 0.5rem;">2022</div>
+                            <h3 style="font-size: 2.2rem; margin-bottom: 1rem;">VocabTrainer (EN-DE)</h3>
+                            <p style="font-size: 1.1rem; margin-bottom: 1.5rem; color: var(--clr-text-muted);">
+                                Ein persönliches Lerntool zur Verbesserung der Englischkenntnisse in den Ferien. Die
+                                Anwendung nutzt
+                                ein Karteikastensystem zur Abfrage von Vokabeln und erstellt detaillierte Statistiken
+                                basierend auf den Lernergebnissen.
+                            </p>
+                            <div style="display: flex; gap: 0.8rem; flex-wrap: wrap; margin-bottom: 2rem;">
+                                <span
+                                    style="background: var(--clr-primary); color: white; padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">HTML</span>
+                                <span
+                                    style="background: var(--clr-bg); color: var(--clr-primary); border: 1px solid var(--clr-primary); padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">CSS</span>
+                                <span
+                                    style="background: var(--clr-bg); color: var(--clr-primary); border: 1px solid var(--clr-primary); padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project: Homepage-Konfigurator -->
+                    <div class="reveal" style="display: flex; gap: 2.5rem; align-items: center;">
+                        <div style="flex: 1; border-radius: 20px; overflow: hidden; box-shadow: var(--shadow-md);">
+                            <img src="assets/images/homepageStr.png" alt="Homepage-Konfigurator" style="width: 100%;">
+                        </div>
+                        <div style="flex: 1;">
+                            <div style="color: var(--clr-primary); font-weight: 600; margin-bottom: 0.5rem;">2022</div>
+                            <h3 style="font-size: 2.2rem; margin-bottom: 1rem;">Homepage-Konfigurator</h3>
+                            <p style="font-size: 1.1rem; margin-bottom: 1.5rem; color: var(--clr-text-muted);">
+                                Diplomarbeitsprojekt zur Optimierung des Verkaufsprozesses und Planung von Webseiten für
+                                Kanzleien. Das Tool
+                                ermöglicht die dynamische Gestaltung von Seitenstrukturen im Kundengespräch und ersetzt
+                                komplexe Excel-Listen durch einen effizienten Export für die Entwicklung.
+                            </p>
+                            <div style="display: flex; gap: 0.8rem; flex-wrap: wrap; margin-bottom: 2rem;">
+                                <span
+                                    style="background: var(--clr-primary); color: white; padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">Angular</span>
+                                <span
+                                    style="background: var(--clr-bg); color: var(--clr-primary); border: 1px solid var(--clr-primary); padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">Node.js</span>
+                                <span
+                                    style="background: var(--clr-bg); color: var(--clr-primary); border: 1px solid var(--clr-primary); padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">MEAN
+                                    Stack</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project: Name It! Game -->
+                    <div class="reveal" style="display: flex; gap: 2.5rem; align-items: center;">
+                        <div style="flex: 1; border-radius: 20px; overflow: hidden; box-shadow: var(--shadow-md);">
+                            <img src="assets/images/nameItGame.png" alt="Name It! Game" style="width: 100%;">
+                        </div>
+                        <div style="flex: 1;">
+                            <div style="color: var(--clr-primary); font-weight: 600; margin-bottom: 0.5rem;">2022</div>
+                            <h3 style="font-size: 2.2rem; margin-bottom: 1rem;">Name It! Game</h3>
+                            <p style="font-size: 1.1rem; margin-bottom: 1.5rem; color: var(--clr-text-muted);">
+                                Ein kurzweiliges Kategorien-Spiel für einen Spieleabend mit Freunden. Die Spieler müssen
+                                unter Zeitdruck
+                                passende Antworten zu den angezeigten Kategorien finden. Ein unterhaltsames Projekt zur
+                                Stärkung meiner JavaScript-Fähigkeiten.
+                            </p>
+                            <div style="display: flex; gap: 0.8rem; flex-wrap: wrap; margin-bottom: 2rem;">
+                                <span
+                                    style="background: var(--clr-primary); color: white; padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">HTML</span>
+                                <span
+                                    style="background: var(--clr-bg); color: var(--clr-primary); border: 1px solid var(--clr-primary); padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">CSS</span>
+                                <span
+                                    style="background: var(--clr-bg); color: var(--clr-primary); border: 1px solid var(--clr-primary); padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project: Wordle Word Filter -->
+                    <div class="reveal" style="display: flex; gap: 2.5rem; align-items: center;">
+                        <div style="flex: 1; border-radius: 20px; overflow: hidden; box-shadow: var(--shadow-md);">
+                            <img src="assets/images/wordleWords.png" alt="Wordle Word Filter" style="width: 100%;">
+                        </div>
+                        <div style="flex: 1;">
+                            <div style="color: var(--clr-primary); font-weight: 600; margin-bottom: 0.5rem;">2022</div>
+                            <h3 style="font-size: 2.2rem; margin-bottom: 1rem;">Wordle Word Filter</h3>
+                            <p style="font-size: 1.1rem; margin-bottom: 1.5rem; color: var(--clr-text-muted);">
+                                Ein hilfreiches Web-Tool zum Filtern möglicher Wörter im Spiel "Wordle". Dieses
+                                Wochenendprojekt half mir, meine Algorithmus-Fähigkeiten zu schärfen und gleichzeitig
+                                einen praktischen Alltagsnutzen zu schaffen.
+                            </p>
+                            <div style="display: flex; gap: 0.8rem; flex-wrap: wrap; margin-bottom: 2rem;">
+                                <span
+                                    style="background: var(--clr-primary); color: white; padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">HTML</span>
+                                <span
+                                    style="background: var(--clr-bg); color: var(--clr-primary); border: 1px solid var(--clr-primary); padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">CSS</span>
+                                <span
+                                    style="background: var(--clr-bg); color: var(--clr-primary); border: 1px solid var(--clr-primary); padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 2021 -->
+                    <!-- Project: Get A Pet -->
+                    <div class="reveal" style="display: flex; gap: 2.5rem; align-items: center;">
+                        <div style="flex: 1; border-radius: 20px; overflow: hidden; box-shadow: var(--shadow-md);">
+                            <img src="assets/images/getAPet.png" alt="Get A Pet" style="width: 100%;">
+                        </div>
+                        <div style="flex: 1;">
+                            <div style="color: var(--clr-primary); font-weight: 600; margin-bottom: 0.5rem;">2021</div>
+                            <h3 style="font-size: 2.2rem; margin-bottom: 1rem;">Get A Pet</h3>
+                            <p style="font-size: 1.1rem; margin-bottom: 1.5rem; color: var(--clr-text-muted);">
+                                "Tinder für Tiere" eine JavaFX-Desktopanwendung zur Vermittlung von Tieren. Im Fach
+                                Projektentwicklung entstanden, bot dieses Teamprojekt erste vertiefte Einblicke in
+                                JavaFX,
+                                JDBC und die Arbeit mit PostgreSQL-Datenbanken.
+                            </p>
+                            <div style="display: flex; gap: 0.8rem; flex-wrap: wrap; margin-bottom: 2rem;">
+                                <span
+                                    style="background: var(--clr-primary); color: white; padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">JavaFX</span>
+                                <span
+                                    style="background: var(--clr-bg); color: var(--clr-primary); border: 1px solid var(--clr-primary); padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">Java</span>
+                                <span
+                                    style="background: var(--clr-bg); color: var(--clr-primary); border: 1px solid var(--clr-primary); padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">PostgreSQL</span>
+                                <span
+                                    style="background: var(--clr-bg); color: var(--clr-primary); border: 1px solid var(--clr-primary); padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">JPA</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project: Samora -->
+                    <div class="reveal" style="display: flex; gap: 2.5rem; align-items: center;">
+                        <div style="flex: 1; border-radius: 20px; overflow: hidden; box-shadow: var(--shadow-md);">
+                            <img src="assets/images/samora.png" alt="Samora" style="width: 100%;">
+                        </div>
+                        <div style="flex: 1;">
+                            <div style="color: var(--clr-primary); font-weight: 600; margin-bottom: 0.5rem;">2021</div>
+                            <h3 style="font-size: 2.2rem; margin-bottom: 1rem;">Samora</h3>
+                            <p style="font-size: 1.1rem; margin-bottom: 1.5rem; color: var(--clr-text-muted);">
+                                Ein atmosphärisches 3D-Adventure- und Rätselspiel, entwickelt in Unity. Meine Aufgaben
+                                umfassten die 3D-Modellierung, Projektkoordination sowie Code-Reviews innerhalb des
+                                Entwicklungsteams.
+                            </p>
+                            <div style="display: flex; gap: 0.8rem; flex-wrap: wrap; margin-bottom: 2rem;">
+                                <span
+                                    style="background: var(--clr-primary); color: white; padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">Unity</span>
+                                <span
+                                    style="background: var(--clr-bg); color: var(--clr-primary); border: 1px solid var(--clr-primary); padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">C#</span>
+                                <span
+                                    style="background: var(--clr-bg); color: var(--clr-primary); border: 1px solid var(--clr-primary); padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">Cinema4D</span>
+                                <span
+                                    style="background: var(--clr-bg); color: var(--clr-primary); border: 1px solid var(--clr-primary); padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">Scrum</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project: Spotify Playlist Analyzer -->
+                    <div class="reveal" style="display: flex; gap: 2.5rem; align-items: center;">
+                        <div style="flex: 1; border-radius: 20px; overflow: hidden; box-shadow: var(--shadow-md);">
+                            <img src="assets/images/spotifyAnalyzer.png" alt="Spotify Playlist Analyzer"
+                                style="width: 100%;">
+                        </div>
+                        <div style="flex: 1;">
+                            <div style="color: var(--clr-primary); font-weight: 600; margin-bottom: 0.5rem;">2021</div>
+                            <h3 style="font-size: 2.2rem; margin-bottom: 1rem;">Spotify Playlist Analyzer</h3>
+                            <p style="font-size: 1.1rem; margin-bottom: 1.5rem; color: var(--clr-text-muted);">
+                                Eine Webapplikation zur detaillierten Analyse von Spotify-Playlists. Über die offizielle
+                                API lassen sich unter anderem Genres, Künstler und Veröffentlichungszeiträume auswerten.
+                                Mein erstes
+                                Projekt mit Python und Flask.
+                            </p>
+                            <div style="display: flex; gap: 0.8rem; flex-wrap: wrap; margin-bottom: 2rem;">
+                                <span
+                                    style="background: var(--clr-primary); color: white; padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">Python</span>
+                                <span
+                                    style="background: var(--clr-bg); color: var(--clr-primary); border: 1px solid var(--clr-primary); padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">Flask</span>
+                                <span
+                                    style="background: var(--clr-bg); color: var(--clr-primary); border: 1px solid var(--clr-primary); padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">Spotify
+                                    API</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 2018 -->
+                    <!-- Project: Space Invaders Remake -->
+                    <div class="reveal" style="display: flex; gap: 4rem; align-items: center;">
+                        <div style="flex: 1; border-radius: 20px; overflow: hidden; box-shadow: var(--shadow-md);">
+                            <img src="assets/images/spaceInvaders.png" alt="Space Invaders Remake" style="width: 100%;">
+                        </div>
+                        <div style="flex: 1;">
+                            <div style="color: var(--clr-primary); font-weight: 600; margin-bottom: 0.5rem;">2018</div>
+                            <h3 style="font-size: 2.2rem; margin-bottom: 1rem;">Space Invaders Remake</h3>
+                            <p style="font-size: 1.1rem; margin-bottom: 1.5rem; color: var(--clr-text-muted);">
+                                Eines meiner ersten Projekte in Java. Diese moderne Abwandlung des Spieleklassikers
+                                "Space Invaders" wurde mit JavaFX realisiert und diente der Vertiefung grundlegender
+                                Programmierkonzepte.
+                            </p>
+                            <div style="display: flex; gap: 0.8rem; flex-wrap: wrap; margin-bottom: 2rem;">
+                                <span
+                                    style="background: var(--clr-primary); color: white; padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">JavaFX</span>
+                                <span
+                                    style="background: var(--clr-bg); color: var(--clr-primary); border: 1px solid var(--clr-primary); padding: 0.5rem 1rem; border-radius: 30px; font-size: 0.85rem; font-weight: 600;">Java</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="container reveal" style="text-align: center; padding: 6rem 0;">
+            <div style="background: var(--clr-primary); padding: 4rem; border-radius: 30px; color: white;">
+                <h2 style="margin-bottom: 1.5rem; font-size: 3rem;">Job für mich?</h2>
+                <p style="margin-bottom: 3rem; font-size: 1.3rem; opacity: 0.9; max-width: 600px; margin-inline: auto;">
+                    Ich bin aktuell auf der Suche nach einer spannenden Position als Developer. Falls du einen
+                    engagierten Teamplayer mit Leidenschaft für moderne Technologien suchst, freue ich mich auf deine
+                    Nachricht!
+                </p>
+                <div style="display: flex; justify-content: center; gap: 1.5rem; flex-wrap: wrap;">
+                    <a href="mailto:maximiliansteiger15@gmail.com" class="btn"
+                        style="background: white; color: var(--clr-primary); padding: 1rem 2.5rem;">E-Mail senden</a>
+                    <a href="https://www.linkedin.com/in/maximilian-steiger-1814981a9/" target="_blank"
+                        style="padding: 1rem 2.5rem; border: 2px solid white; color: white; border-radius: 8px; font-weight: 600; text-decoration: none;">LinkedIn</a>
+                    <a href="https://github.com/maximiliansteiger" target="_blank"
+                        style="padding: 1rem 2.5rem; border: 2px solid white; color: white; border-radius: 8px; font-weight: 600; text-decoration: none;">GitHub</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer
+        style="text-align: center; padding: 3rem 0; color: var(--clr-text-muted); border-top: 1px solid var(--clr-border);">
+        <p>&copy; 2026 Maximilian Steiger. Alle Rechte vorbehalten.</p>
+    </footer>
+
+</body>
+
+</html>
